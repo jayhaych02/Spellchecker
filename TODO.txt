@@ -1,0 +1,6 @@
+Goals :
+- migrate to C++ 23 
+- figure out priority system
+- understand & test other simulation methods
+- arbitrary words sent to test instead  of static 
+- folder cleanup
